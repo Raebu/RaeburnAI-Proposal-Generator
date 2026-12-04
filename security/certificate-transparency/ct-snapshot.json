@@ -177,62 +177,6 @@
     {
       "common_name": "",
       "domain": "theraeburngroup.com",
-      "entry_timestamp": "e7a5711c593f3bdd3bbbd7c469012cf1e5d1c85dba1af129420cd748f22e86d9",
-      "id": "16980534468",
-      "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
-      "names": [
-        "management.theraeburngroup.com"
-      ],
-      "not_after": "2026-12-03T08:31:39Z",
-      "not_before": "2026-09-04T08:31:40Z",
-      "serial_number": "a060bbc7f8087a046385805da3d705cf37231b07c651d73ba1b297cdfae2713b",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
-      "entry_timestamp": "7b42f6c8f6cd074d811095d572412b391382c58c42f472a7a1095f9d77cf6df1",
-      "id": "16981315610",
-      "issuer_name": "C=US, O=Let's Encrypt, CN=YR2",
-      "names": [
-        "insurance.theraeburngroup.com"
-      ],
-      "not_after": "2026-12-03T09:29:40Z",
-      "not_before": "2026-09-04T09:29:41Z",
-      "serial_number": "af88aba42309a87e76d9a703896fd093830491d07f556627ff96c6492c25acc3",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
-      "entry_timestamp": "d8591daa0acea84cac6cdaa6c34b3e2ffbfea2e37174ad4c56dd49d50fc86282",
-      "id": "16981728476",
-      "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
-      "names": [
-        "finance.theraeburngroup.com"
-      ],
-      "not_after": "2026-12-03T09:59:01Z",
-      "not_before": "2026-09-04T09:59:02Z",
-      "serial_number": "9dca6952bf2cb8caddf059a87b99941237a0b8cd732cfdb854e54359d20b48d0",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
-      "entry_timestamp": "45da31cc72a411c18ece3fe3a5f0fceb0b1ece79627536413971a6ac8ac53711",
-      "id": "16983764859",
-      "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
-      "names": [
-        "healthcare.theraeburngroup.com"
-      ],
-      "not_after": "2026-12-03T12:33:32Z",
-      "not_before": "2026-09-04T12:33:33Z",
-      "serial_number": "5ec3ea46ccd01cc56e1ecd68dfef2c27ef73ba833ab88da0b3b3720cb42dd49e",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
       "entry_timestamp": "00168d9faaa0b4835836afd67d40844c28e020b2b8e14ffe08ea4dc46a303374",
       "id": "17022313229",
       "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
