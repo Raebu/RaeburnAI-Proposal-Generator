@@ -436,7 +436,7 @@
       ],
       "not_after": "2027-01-12T18:58:07Z",
       "not_before": "2026-10-14T17:58:10Z",
-      "serial_number": "7a38e34fed1d829bfada58c7bdff9cb80a962840691a24e16879d57babda922b",
+      "serial_number": "bc3bd5eac64beb4c68f0d2f3461fb8fca479883c2c72a8e2a7bde91ea154faaa",
       "source": "certspotter"
     },
     {
@@ -2139,6 +2139,70 @@
       "not_after": "2027-03-11T12:54:32Z",
       "not_before": "2026-12-11T12:54:33Z",
       "serial_number": "1fad9d96899f2b11c568cf1d81388f5b71185b74456b0ae2fb83b5e61672b056",
+      "source": "certspotter"
+    },
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "c45b0ef7bf06b2017da953d2059ca8db0254dde5833b626ef2074532f881e54f",
+      "id": "18980310451",
+      "issuer_name": "C=US, O=Google Trust Services, CN=WR1",
+      "names": [
+        "*.directors.theraeburngroup.com",
+        "directors.theraeburngroup.com",
+        "theraeburngroup.com"
+      ],
+      "not_after": "2027-03-12T19:19:13Z",
+      "not_before": "2026-12-12T18:22:17Z",
+      "serial_number": "3a6573ab0b382c95a4da1d6766518d54ca099dce240bc17f10dea784248bb2ec",
+      "source": "certspotter"
+    },
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "d067f9d84523339b7598f10cdd5aee42274f99ad4c84db6745e69c324ffc28ae",
+      "id": "18980338000",
+      "issuer_name": "C=US, O=Google Trust Services, CN=WE1",
+      "names": [
+        "*.directors.theraeburngroup.com",
+        "directors.theraeburngroup.com",
+        "theraeburngroup.com"
+      ],
+      "not_after": "2027-02-10T17:22:24Z",
+      "not_before": "2026-12-12T18:23:17Z",
+      "serial_number": "bce585f417a9809bd4002713cd27eff7a34491d10246d3f44f0e8ec0be649557",
+      "source": "certspotter"
+    },
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "64a1306fbadcbd9e3d9a220866697a32f12933972e34e333e13e942d33ce5d9e",
+      "id": "18980467667",
+      "issuer_name": "C=US, O=Google Trust Services, CN=WR1",
+      "names": [
+        "*.directors.theraeburngroup.com",
+        "directors.theraeburngroup.com",
+        "theraeburngroup.com"
+      ],
+      "not_after": "2027-03-12T19:32:25Z",
+      "not_before": "2026-12-12T18:33:43Z",
+      "serial_number": "ab315003353bcd14cf97e4752858ca2d82e3d7cfd8f00efe2b29e14f5bcadf47",
+      "source": "certspotter"
+    },
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "f1af517f8a75abba2ad56509ccfffd1657b1fca2052dd85ebc948cc599ce5b64",
+      "id": "18980482955",
+      "issuer_name": "C=US, O=Google Trust Services, CN=WE1",
+      "names": [
+        "*.directors.theraeburngroup.com",
+        "directors.theraeburngroup.com",
+        "theraeburngroup.com"
+      ],
+      "not_after": "2027-02-10T17:33:49Z",
+      "not_before": "2026-12-12T18:35:39Z",
+      "serial_number": "1a0b090568345830559a780a9ee1ddaa2c3f5c6b5dca4e6098ec9ddf111ab372",
       "source": "certspotter"
     }
   ],
