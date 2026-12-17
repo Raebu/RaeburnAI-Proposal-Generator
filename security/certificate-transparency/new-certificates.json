@@ -1,20 +1,5 @@
 {
-  "certificates": [
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
-      "entry_timestamp": "f6bb4bccc95c993a140bdd7771eb9beed9af47a190768a0e065591eeaf8b91ef",
-      "id": "19057191267",
-      "issuer_name": "C=US, O=Let's Encrypt, CN=YE2",
-      "names": [
-        "electrician.theraeburngroup.com"
-      ],
-      "not_after": "2027-03-16T16:04:40Z",
-      "not_before": "2026-12-16T16:04:41Z",
-      "serial_number": "a236aef2a16085b78ead3c8dee584b4adba2cb088c869475ff8a9bb00fc99407",
-      "source": "certspotter"
-    }
-  ],
+  "certificates": [],
   "domains": [
     "theraeburngroup.com",
     "caringcrewco.com"
