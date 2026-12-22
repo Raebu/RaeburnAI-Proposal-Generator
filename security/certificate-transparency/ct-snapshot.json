@@ -162,20 +162,6 @@
     {
       "common_name": "",
       "domain": "theraeburngroup.com",
-      "entry_timestamp": "3c4e82c6f63ef8786b0293775266be842f2c45834bd5cdd7b4c856e4a956ba9f",
-      "id": "17358007457",
-      "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
-      "names": [
-        "mihelpr.theraeburngroup.com"
-      ],
-      "not_after": "2026-12-22T04:33:22Z",
-      "not_before": "2026-09-23T04:33:23Z",
-      "serial_number": "7d57c3e58c5fd292620216fea2137afa93fb248818a8ab8977a1451d6ec1ec5f",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
       "entry_timestamp": "754c7a61b32793abd9db0871a2eec0dc2b3929ea6398f5f61b2c2ca7886f0cda",
       "id": "17444452500",
       "issuer_name": "C=US, O=Let's Encrypt, CN=YE2",
@@ -2440,6 +2426,20 @@
       "not_after": "2027-03-21T16:50:58Z",
       "not_before": "2026-12-21T16:50:59Z",
       "serial_number": "622d421bac41ddcf444ad17fd21ca3d4b4d02332532fc119a0043cbe511b9000",
+      "source": "certspotter"
+    },
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "bcaa5f142a165e036dedb1d4f00819d1de906e83f38f65269eafa4fbe606a342",
+      "id": "19173456118",
+      "issuer_name": "C=US, O=Let's Encrypt, CN=YE2",
+      "names": [
+        "electrician.theraeburngroup.com"
+      ],
+      "not_after": "2027-03-22T09:42:32Z",
+      "not_before": "2026-12-22T09:42:33Z",
+      "serial_number": "46885dcba44c2f53d65fa4be08c849ea778f27945f3202a3dab36fae73873098",
       "source": "certspotter"
     }
   ],
