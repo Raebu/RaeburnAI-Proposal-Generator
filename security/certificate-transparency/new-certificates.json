@@ -1,38 +1,5 @@
 {
-  "certificates": [
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
-      "entry_timestamp": "f86993f10afde8a027ed7b4cc2f4cf388ebdf645878c65b7d39ed7144aba713c",
-      "id": "19194989236",
-      "issuer_name": "C=US, O=Google Trust Services, CN=WE6",
-      "names": [
-        "*.christmas.theraeburngroup.com",
-        "christmas.theraeburngroup.com",
-        "theraeburngroup.com"
-      ],
-      "not_after": "2027-02-21T09:28:19Z",
-      "not_before": "2026-12-23T10:28:22Z",
-      "serial_number": "62a81702dccec078cb901f21be87742ff933ba9e9fccb3fd71af43c73e64c20a",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "theraeburngroup.com",
-      "entry_timestamp": "c640e880ef5176ff91e8cbd58bc6f9ba3d0e3b88f4a657c4196ec80c4c1b8f81",
-      "id": "19195030724",
-      "issuer_name": "C=US, O=Google Trust Services, CN=WR1",
-      "names": [
-        "*.christmas.theraeburngroup.com",
-        "christmas.theraeburngroup.com",
-        "theraeburngroup.com"
-      ],
-      "not_after": "2027-03-23T11:26:02Z",
-      "not_before": "2026-12-23T10:28:12Z",
-      "serial_number": "dc58e15e8d0f427201ec10684edd92a554faeceea867f8c4b2bb9bef8c1c5af2",
-      "source": "certspotter"
-    }
-  ],
+  "certificates": [],
   "domains": [
     "theraeburngroup.com",
     "caringcrewco.com"
