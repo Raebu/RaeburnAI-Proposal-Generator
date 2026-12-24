@@ -9,7 +9,7 @@ export function proxy(request: NextRequest) {
   const password = process.env.PROPOSAL_ACCESS_PASSWORD;
 
   if (!password) {
-    const paid = process.env.NODE_ENV === 'production' && Boolean(process.env.OPENAI_API_KEY);
+    const paid = process.env.NODE_ENV === 'production' && Boolean(process.env.OPENAI_API_KEY || process.env.RAEBURNAI_ROUTER_KEY);
     if (paid && request.nextUrl.pathname.startsWith('/api/proposals')) {
       return NextResponse.json({ error: 'Access control is not configured.' }, { status: 503 });
     }
