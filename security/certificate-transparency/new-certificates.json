@@ -1,5 +1,22 @@
 {
-  "certificates": [],
+  "certificates": [
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "fb4c8ef593deb4c9dc1f9ce0fb0e7fab99f5c0b781d7ce0db9ad9dd0f6d0a8e5",
+      "id": "19240904623",
+      "issuer_name": "C=US, O=Google Trust Services, CN=WR1",
+      "names": [
+        "*.office-routing-test.theraeburngroup.com",
+        "office-routing-test.theraeburngroup.com",
+        "theraeburngroup.com"
+      ],
+      "not_after": "2027-03-25T18:43:02Z",
+      "not_before": "2026-12-25T17:46:08Z",
+      "serial_number": "eb43a10283f663978573c01af484bf2b63e2a1a848f55f42b9966f5046bc271a",
+      "source": "certspotter"
+    }
+  ],
   "domains": [
     "theraeburngroup.com",
     "caringcrewco.com"
