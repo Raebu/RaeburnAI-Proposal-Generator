@@ -45,11 +45,12 @@ async function routerProposal(input: ProposalInput, baseURL: string, apiKey: str
     const response = await client.chat.completions.create({
       model: 'auto',
       temperature: 0.3,
-      max_tokens: 700,
+      // A CPU model writes about 8 tokens a second, so the budget is the response time.
+      max_tokens: Number(process.env.RAEBURNAI_PROPOSAL_MAX_TOKENS) || 320,
       response_format: { type: 'json_object' },
       messages: [
         { role: 'system', content: SYSTEM },
-        { role: 'user', content: `${context}\nReturn only these three short string fields as JSON: ${NARRATIVE.join(', ')}. Do not state prices, savings or other figures.` }
+        { role: 'user', content: `${context}\nReturn only these three string fields as JSON: ${NARRATIVE.join(', ')}. Write at most two sentences in each. Do not state prices, savings or other figures.` }
       ]
     });
     const parsed = JSON.parse(response.choices[0]?.message?.content ?? '') as Record<string, unknown>;
