@@ -3,21 +3,6 @@
     {
       "common_name": "",
       "domain": "caringcrewco.com",
-      "entry_timestamp": "ed1ce6be9a00e631dbcf7c89a3329cc573f272fd0ac62b96a14eef471bf0d055",
-      "id": "17514071409",
-      "issuer_name": "C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36",
-      "names": [
-        "*.caringcrewco.com",
-        "caringcrewco.com"
-      ],
-      "not_after": "2026-12-28T16:17:28Z",
-      "not_before": "2026-10-01T00:00:00Z",
-      "serial_number": "66e2766812f3f931d044b389f68cb6dc147b68365e2f152d91bf7b657271f753",
-      "source": "certspotter"
-    },
-    {
-      "common_name": "",
-      "domain": "caringcrewco.com",
       "entry_timestamp": "11efabb35896cef340016738d6cb7040ad93df0ba3d75358fa1dc3a6c29119f5",
       "id": "17842419671",
       "issuer_name": "C=US, O=Let's Encrypt, CN=YR1",
@@ -2688,6 +2673,20 @@
       "not_after": "2027-02-23T19:32:11Z",
       "not_before": "2026-12-25T20:33:01Z",
       "serial_number": "9024a84f90bd0b6603737ac3700ff414a975e70310c72d4dac28571a0000df49",
+      "source": "certspotter"
+    },
+    {
+      "common_name": "",
+      "domain": "theraeburngroup.com",
+      "entry_timestamp": "3c8bad75ee517c47b0e238d5e839a4286382dd2f30a57ea6d9202954f822c339",
+      "id": "19297828316",
+      "issuer_name": "C=US, O=Let's Encrypt, CN=YE1",
+      "names": [
+        "electrician.theraeburngroup.com"
+      ],
+      "not_after": "2027-03-28T08:45:03Z",
+      "not_before": "2026-12-28T08:45:04Z",
+      "serial_number": "651fc48f9c1b4007cef62e652792455181f0000d00bf02141c5b5fdeba0ed028",
       "source": "certspotter"
     }
   ],
