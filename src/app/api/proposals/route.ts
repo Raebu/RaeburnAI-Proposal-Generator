@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { generateProposal } from '~/lib/ai/generateProposal';
+import { fallbackProposal, generateProposal } from '~/lib/ai/generateProposal';
 import { buildSourceManifest } from '~/lib/ai/provenance';
 import { proposalInputSchema } from '~/lib/proposals/schema';
 import { auditLog } from '~/lib/security/audit';
@@ -12,7 +12,9 @@ function getClientKey(request: Request) {
 
 export async function POST(request: Request) {
   const actor = getClientKey(request);
-  const rateLimit = checkRateLimit(actor);
+  // The calculated draft never calls a model, so it is limited separately from full generation.
+  const draftOnly = new URL(request.url).searchParams.get('draft') === '1';
+  const rateLimit = checkRateLimit(draftOnly ? `draft:${actor}` : actor);
 
   if (!rateLimit.allowed) {
     auditLog({ action: 'proposal.generate', actor, outcome: 'blocked' });
@@ -25,6 +27,12 @@ export async function POST(request: Request) {
   try {
     const json = await request.json();
     const input = proposalInputSchema.parse(json);
+    if (draftOnly) {
+      return NextResponse.json(
+        { proposal: fallbackProposal(input), draft: true },
+        { headers: { 'X-Content-Type-Options': 'nosniff' } }
+      );
+    }
     const sourceManifest = buildSourceManifest(input);
     const proposal = await generateProposal(input);
 

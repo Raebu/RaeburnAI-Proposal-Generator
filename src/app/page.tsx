@@ -19,6 +19,7 @@ export default function HomePage() {
   const [loading, setLoading] = useState(false);
   const [proposal, setProposal] = useState<ProposalOutput | null>(null);
   const [error, setError] = useState('');
+  const [draft, setDraft] = useState(false);
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -26,17 +27,31 @@ export default function HomePage() {
     setError('');
     const form = new FormData(event.currentTarget);
     const payload = Object.fromEntries(form.entries());
+    setProposal(null);
+    setDraft(false);
 
-    const response = await fetch('/api/proposals', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(payload)
-    });
+    const request = (path: string) =>
+      fetch(path, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      }).then(async (response) => {
+        const data = await response.json();
+        if (!response.ok) throw new Error(data.error || 'Something went wrong');
+        return data.proposal as ProposalOutput;
+      });
 
-    const data = await response.json();
-    setLoading(false);
-    if (!response.ok) return setError(data.error || 'Something went wrong');
-    setProposal(data.proposal);
+    try {
+      // Calculated sections appear at once; the model's wording replaces the draft when ready.
+      setProposal(await request('/api/proposals?draft=1'));
+      setDraft(true);
+      setProposal(await request('/api/proposals'));
+      setDraft(false);
+    } catch (failure) {
+      setError(failure instanceof Error ? failure.message : 'Something went wrong');
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -68,7 +83,7 @@ export default function HomePage() {
             <button disabled={loading} className="mt-6 w-full rounded-xl bg-sky-400 px-5 py-3 font-bold text-slate-950 hover:bg-sky-300 disabled:opacity-60">
               {loading ? 'Generating...' : 'Generate proposal'}
             </button>
-            {error && <p className="mt-4 rounded-xl bg-red-500/20 p-3 text-red-100">{error}</p>}
+            {error && <p role="alert" className="mt-4 rounded-xl bg-red-500/20 p-3 text-red-100">{error}</p>}
           </form>
 
           <section className="rounded-3xl border border-white/10 bg-white p-6 text-slate-950">
@@ -77,7 +92,16 @@ export default function HomePage() {
                 Your proposal output will appear here.
               </div>
             ) : (
-              <ProposalView proposal={proposal} />
+              <>
+                <p role="status" className="mb-4 text-sm font-medium text-slate-600">
+                  {draft
+                    ? loading
+                      ? 'Draft ready. Writing the tailored summary…'
+                      : 'Draft only: the tailored summary could not be written.'
+                    : 'Proposal ready.'}
+                </p>
+                <ProposalView proposal={proposal} />
+              </>
             )}
           </section>
         </div>
